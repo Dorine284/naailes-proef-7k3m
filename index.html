@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Naailes van Nanoushka</title>
+<meta name="description" content="Leer gaten in stoffen repareren in de naailes van Nanoushka, op maandag- en donderdagavond in het MECC in Maarssenbroek.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="logo.png">
+<meta property="og:title" content="Naailes van Nanoushka"><meta property="og:description" content="Leer gaten in stoffen repareren, op maandag- en donderdagavond in het MECC in Maarssenbroek.">
+<style>
+@font-face{font-family:Jost;src:url(jost-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Jura;src:url(jura-latin-wght-normal.woff2) format("woff2");font-weight:300 700;font-display:swap}
+:root{color-scheme:light;--zee:#4cb7b4;--mos:#2f3f2a;--bruin:#5e3019;--ink:#26331f;--geel:#f6cf63;--terra:#cf6a3f;--licht:#e2f1ef}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Jura,Jost,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,52px);font-weight:700}h2{font-size:clamp(32px,5vw,42px);font-weight:700}h3{font-size:21px}
+p{margin:0;max-width:60ch}
+.band{padding:clamp(40px,6vw,76px) max(20px,calc((100vw - 1120px)/2))}
+.blauw{background:var(--mos);color:#fff}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px max(20px,calc((100vw - 1120px)/2));background:var(--zee);color:var(--ink)}
+header b{font:700 20px Jura,sans-serif}
+header b{display:flex;align-items:center;gap:10px}header b svg{width:34px;height:50px;flex:none}
+header nav{display:flex;gap:18px}header a{color:var(--ink);display:flex;align-items:center;min-height:44px}
+.hero{background:var(--zee);color:var(--ink);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:0 32px;padding:20px 0 0 max(20px,calc((100vw - 1120px)/2));overflow:hidden}
+.hero div{display:grid;gap:20px;justify-items:start;padding-block:20px 48px}
+.hero p{font-size:19px}
+.hero svg{display:block;width:100%;align-self:end}
+.knop{display:inline-flex;align-items:center;min-height:52px;padding:10px 26px;border-radius:10px;background:var(--bruin);color:#fff;font-weight:600;font-size:18px;text-decoration:none}
+a:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin:32px 0 0}
+dl div{position:relative;padding:26px 24px 28px;border-radius:14px;background:var(--lap);color:var(--op,#26331f);transform:rotate(var(--r,0deg));outline:3px dashed var(--draad);outline-offset:-11px}
+dl div:nth-child(1){--lap:#5e3019;--op:#fff;--draad:#f6cf63;--r:-1.2deg}dl div:nth-child(2){--lap:#4cb7b4;--draad:#fff;--r:.8deg}dl div:nth-child(3){--lap:#fff;--draad:#4cb7b4;--r:-.6deg}
+dl div:nth-child(4){--lap:#f6cf63;--draad:#5e3019;--r:1deg}dl div:nth-child(5){--lap:#2f3f2a;--op:#fff;--draad:#4cb7b4;--r:-.8deg}dl div:nth-child(6){--lap:#eda07c;--draad:#fff;--r:1.2deg}
+#praktisch{background:var(--licht)}
+.vlag{display:block;width:100%;height:70px;background:var(--zee)}
+ol li::before{content:"";display:block;width:46px;height:46px;margin-bottom:14px;border-radius:50%;background:radial-gradient(circle at 36% 36%,#26331f 3.5px,transparent 4px),radial-gradient(circle at 64% 36%,#26331f 3.5px,transparent 4px),radial-gradient(circle at 36% 64%,#26331f 3.5px,transparent 4px),radial-gradient(circle at 64% 64%,#26331f 3.5px,transparent 4px),radial-gradient(circle,var(--k) 58%,#fff 60%)}
+ol li:nth-child(1){--k:#4cb7b4}ol li:nth-child(2){--k:#f6cf63}ol li:nth-child(3){--k:#eda07c}
+dt{font-weight:600}dd{margin:4px 0 0;font:700 23px/1.2 Jura,sans-serif}
+.open{display:inline-block;font:600 16px/1.4 Jost,sans-serif;background:#ffe9a6;color:#4d3900;border:2px dashed #a67c00;border-radius:6px;padding:4px 10px;margin-top:4px}
+ol{list-style:none;padding:0;margin:28px 0 32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 36px}
+ol p{margin-top:6px}
+.klein{font-size:15px;margin-top:22px}
+.contact img{display:block;width:min(100%,340px);height:auto;margin:auto}.contact h2{margin-bottom:14px}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 36px;align-items:center}
+footer{background:var(--bruin);color:#fff;padding:24px max(20px,calc((100vw - 1120px)/2));font-size:15px}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr);padding:16px 0 0}.hero div{padding:12px 20px 4px}
+dl,ol,.contact{grid-template-columns:minmax(0,1fr)}header b{font-size:18px}header nav a:first-child{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.proef{margin:0;max-width:none;background:var(--geel);color:var(--ink);text-align:center;font-weight:500;padding:10px 20px}
+</style></head><body>
+<p class="proef">Dit is een proefversie. Aanmelden kan nog niet.</p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="klaver" viewBox="-62 -62 124 180" overflow="visible"><g fill="#5e3019"><path transform="rotate(-17)" d="M0 0C-12 -10 -25 -24 -23 -41C-20 -62 20 -62 23 -41C25 -24 12 -10 0 0Z"/><path transform="rotate(62)" d="M0 0C-12 -10 -25 -24 -23 -41C-20 -62 20 -62 23 -41C25 -24 12 -10 0 0Z"/><path transform="rotate(157)" d="M0 0C-12 -10 -25 -24 -23 -41C-20 -62 20 -62 23 -41C25 -24 12 -10 0 0Z"/><path transform="rotate(250)" d="M0 0C-12 -10 -25 -24 -23 -41C-20 -62 20 -62 23 -41C25 -24 12 -10 0 0Z"/></g><path d="M-9 26C-16 60 -12 88 0 116" fill="none" stroke="#2f3f2a" stroke-width="8" stroke-linecap="round"/></symbol></svg>
+<header><b><svg viewBox="-62 -62 124 180" aria-hidden="true"><use href="#klaver" x="-62" y="-62" width="124" height="180"/></svg>Naailes van Nanoushka</b><nav><a href="#praktisch">Praktisch</a><a href="#aanmelden">Aanmelden</a></nav></header>
+<main>
+<svg class="vlag" viewBox="0 0 1280 70" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="M0 6Q640 38 1280 6" fill="none" stroke="#fff" stroke-width="4"/><path d="M8 6.397499999999999L72 9.3975L40 49.8975Z" fill="#cf6a3f"/><path d="M88 10.097499999999998L152 12.697500000000002L120 53.3975Z" fill="#f6cf63"/><path d="M168 13.2975L232 15.4975L200 56.3975Z" fill="#eda07c"/><path d="M248 15.997499999999999L312 17.7975L280 58.8975Z" fill="#2f3f2a"/><path d="M328 18.197499999999998L392 19.5975L360 60.8975Z" fill="#5e3019"/><path d="M408 19.8975L472 20.8975L440 62.3975Z" fill="#fff"/><path d="M488 21.0975L552 21.697499999999998L520 63.3975Z" fill="#cf6a3f"/><path d="M568 21.7975L632 21.997500000000002L600 63.8975Z" fill="#f6cf63"/><path d="M648 21.997500000000002L712 21.7975L680 63.8975Z" fill="#eda07c"/><path d="M728 21.697499999999998L792 21.0975L760 63.3975Z" fill="#2f3f2a"/><path d="M808 20.8975L872 19.8975L840 62.3975Z" fill="#5e3019"/><path d="M888 19.5975L952 18.197499999999998L920 60.8975Z" fill="#fff"/><path d="M968 17.7975L1032 15.997499999999999L1000 58.8975Z" fill="#cf6a3f"/><path d="M1048 15.4975L1112 13.2975L1080 56.3975Z" fill="#f6cf63"/><path d="M1128 12.697500000000002L1192 10.097499999999998L1160 53.3975Z" fill="#eda07c"/><path d="M1208 9.3975L1272 6.397499999999999L1240 49.8975Z" fill="#2f3f2a"/></svg>
+<section class="hero"><div>
+<h1>Gat in je kleren? Leer het zelf repareren</h1>
+<p>In de naailes van Nanoushka leer je gaten in stoffen herstellen. Op maandag- en donderdagavond in het MECC in Maarssenbroek, voorlopig gratis.</p>
+<a class="knop" href="#aanmelden">Ik wil meedoen</a></div>
+<svg viewBox="0 0 640 440" role="img" aria-label="Tekening van een naaimachine die een gele stiknaad maakt in roze stof met een opgenaaid lapje">
+<circle cx="350" cy="215" r="205" fill="#86d0cd"/>
+<path d="M0 372H640V440H0Z" fill="#2f3f2a"/>
+<!-- garen -->
+<path d="M452 66V38" stroke="#e6efed" stroke-width="6"/><rect x="430" y="36" width="44" height="50" rx="5" fill="#f6cf63"/><path d="M430 48h44M430 58h44M430 68h44" stroke="#c99a2a" stroke-width="3"/><rect x="424" y="30" width="56" height="9" rx="4" fill="#fff"/><rect x="424" y="82" width="56" height="9" rx="4" fill="#fff"/>
+<path d="M432 60C360 20 260 40 214 92" fill="none" stroke="#f6cf63" stroke-width="3"/>
+<!-- machine -->
+<path d="M160 122Q160 90 196 90H498Q540 90 540 132V330H424V214Q424 196 404 196H258V226H176Q160 226 160 208Z" fill="#fff"/>
+<path d="M500 90Q540 92 540 132V330H506V130Q506 104 484 90Z" fill="#dbe8e5"/>
+<path d="M160 190H258V226H176Q160 226 160 208Z" fill="#dbe8e5"/>
+<rect x="100" y="326" width="470" height="50" rx="12" fill="#fff"/><path d="M100 354H570V364Q570 376 558 376H112Q100 376 100 364Z" fill="#dbe8e5"/>
+<rect x="540" y="158" width="18" height="24" fill="#8fa39d"/><rect x="556" y="134" width="26" height="72" rx="9" fill="#cf6a3f"/><path d="M574 134q8 2 8 9v54q0 7-8 9z" fill="#a34d28"/>
+<circle cx="464" cy="150" r="21" fill="#5e3019"/><path d="M464 150V134" stroke="#f6cf63" stroke-width="5" stroke-linecap="round"/>
+<circle cx="464" cy="214" r="14" fill="#cf6a3f"/><path d="M280 128h120M280 146h84" stroke="#5e3019" stroke-width="6" stroke-linecap="round"/>
+<circle cx="214" cy="118" r="10" fill="#8fa39d"/><path d="M214 118V226" stroke="#f6cf63" stroke-width="3"/>
+<!-- naald -->
+<rect x="204" y="224" width="20" height="26" rx="3" fill="#8fa39d"/><path d="M211 250h6v52l-3 14-3-14z" fill="#f4f8f7"/><path d="M194 306h42l8 10h-50z" fill="#5f746d"/>
+<!-- stof -->
+<path d="M0 336C60 316 130 318 214 318S330 316 372 326C392 332 382 350 398 372C412 392 400 420 414 440H0Z" fill="#cf6a3f"/>
+<path d="M300 319C350 316 372 322 376 332C382 350 384 356 398 372C412 392 400 420 414 440H372C352 404 366 362 300 319Z" fill="#a34d28"/>
+<path d="M0 398C70 372 150 372 214 320" fill="none" stroke="#f6cf63" stroke-width="6" stroke-dasharray="18 10" stroke-linecap="round"/>
+<!-- lapje op het gat --><g transform="rotate(-9 262 392)"><rect x="226" y="358" width="74" height="68" rx="8" fill="#4cb7b4"/><rect x="233" y="365" width="60" height="54" rx="4" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="9 6"/><use href="#klaver" x="244" y="366" width="38" height="54"/></g>
+<!-- schaar -->
+<g fill="none" stroke="#f6cf63" stroke-width="9"><circle cx="574" cy="414" r="14"/><circle cx="604" cy="392" r="14"/></g><path d="M562 407L470 392L566 418ZM592 398L474 424L600 404Z" fill="#f4f8f7"/>
+</svg></section>
+<section class="band" id="praktisch"><h2>Praktische informatie</h2>
+<dl>
+<div><dt>Waar</dt><dd>MECC, Maarssenbroek<br><span class="open">Adres nog invullen</span></dd></div>
+<div><dt>Dagen en tijden</dt><dd>Maandagavond en donderdagavond, 19:00 tot 20:30 uur</dd></div>
+<div><dt>Eerste les</dt><dd><span class="open">Startdatum nog invullen</span></dd></div>
+<div><dt>Prijs</dt><dd>Voorlopig gratis</dd></div>
+<div><dt>Groepsgrootte</dt><dd>Maximaal 6 mensen per groep</dd></div>
+<div><dt>Voor wie</dt><dd><span class="open">Niveau nog invullen</span></dd></div>
+</dl></section>
+<section class="band blauw" id="aanmelden"><h2>Zo meld je je aan</h2>
+<ol>
+<li><h3>Vul het formulier in</h3><p>Je naam, hoe we je kunnen bereiken en welke avond je wilt komen. Je hebt geen account nodig.</p></li>
+<li><h3>Nanoushka bekijkt je aanmelding</h3><p>Zij ziet of er nog plek is op de avond die je kiest.</p></li>
+<li><h3>Je krijgt bericht</h3><p>Je plek is pas zeker als Nanoushka die heeft bevestigd.</p></li>
+</ol>
+<!--FORMULIER--><span class="open">Aanmelden kan nog niet. Hier komt de aanmeldknop.</span>
+<p class="klein">Het formulier loopt via Google Formulieren. Je gegevens worden alleen gebruikt voor de naailessen.</p></section>
+<section class="band contact"><img src="logo.png" width="788" height="788" alt="Logo Made by NØus, upcycle and repair"><div><h2>Eerst iets vragen?</h2><p>Neem contact op met Nanoushka:<br><span class="open">Telefoon of e-mail nog invullen</span></p></div></section>
+</main>
+<footer>Naailes van Nanoushka, MECC Maarssenbroek</footer>
+</body></html>
